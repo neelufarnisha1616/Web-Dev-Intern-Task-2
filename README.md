@@ -1,2 +1,22 @@
-# Web-Dev-Intern-Task-2
-A simple front-end To-Do List web application built using HTML, CSS, and Vanilla JavaScript that allows users to add, mark complete, and delete tasks dynamically.
+# To-Do List Web App
+
+This project is a simple front-end To-Do List application built using HTML, CSS, and Vanilla JavaScript.
+
+## Features
+- Add new tasks
+- Mark tasks as completed
+- Delete tasks
+- Instant UI updates without page reload
+
+## Technologies Used
+- HTML5
+- CSS3
+- Vanilla JavaScript
+
+## Learning Outcome
+- DOM manipulation
+- Event handling
+- Dynamic UI updates
+
+## Author
+Neelufarnisha
